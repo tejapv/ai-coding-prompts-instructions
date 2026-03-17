@@ -1,0 +1,34 @@
+site_name: Copilot Cookbook
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
+  - Copilot Cookbook:
+      - Overview: copilot-cookbook/index.md
+      - Prompts:
+          - Prompt Index: copilot-cookbook/prompts/index.md
+          - Bug Fix: copilot-cookbook/prompts/bug-fix.md
+          - Code Review: copilot-cookbook/prompts/code-review.md
+          - Documentation: copilot-cookbook/prompts/documentation.md
+          - Feature Implementation: copilot-cookbook/prompts/feature.md
+          - Migration: copilot-cookbook/prompts/migration.md
+          - Refactoring: copilot-cookbook/prompts/refactoring.md
+          - Test Writing: copilot-cookbook/prompts/test-writing.md
+          - Setup Assistant: copilot-cookbook/prompts/setup-assistant.md
+          - Prompt Catalog Reference: copilot-cookbook/prompts/prompts-readme.md
+      - Rules:
+          - Rules Index: copilot-cookbook/rules/index.md
+          - Coding Practices: copilot-cookbook/rules/coding-practices.md
+          - Error Handling: copilot-cookbook/rules/error-handling.md
+          - Framework-Specific Template: copilot-cookbook/rules/framework-specific.md
+          - Language Style Template: copilot-cookbook/rules/language-style.md
+          - Performance: copilot-cookbook/rules/performance.md
+          - Testing Patterns: copilot-cookbook/rules/testing-patterns.md
+          - Rules Catalog Reference: copilot-cookbook/rules/rules-readme.md
+      - References:
+          - References Index: copilot-cookbook/references/index.md
+          - Starter Kit README: copilot-cookbook/references/starter-kit-readme.md
+          - Customization Guide: copilot-cookbook/references/customization-guide.md
+      - Templates:
+          - Prompt Doc Template: copilot-cookbook/templates/prompt-template.md
+          - Rule Doc Template: copilot-cookbook/templates/rule-template.md
